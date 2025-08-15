@@ -73,7 +73,10 @@ Future<void> run(
   final res = CodeGeneratorResponse();
   // Adding here instead of setting directly lets us avoid a direct dependency on fixnum package.
   res.supportedFeatures = res.supportedFeatures +
-      CodeGeneratorResponse_Feature.FEATURE_PROTO3_OPTIONAL.value;
+      CodeGeneratorResponse_Feature.FEATURE_PROTO3_OPTIONAL.value +
+      CodeGeneratorResponse_Feature.FEATURE_SUPPORTS_EDITIONS.value;
+  res.minimumEdition = 998; // EDITION_PROTO2
+  res.maximumEdition = 1000; // EDITION_2023
   try {
     final files = generate(Schema.fromProto(
       CodeGeneratorRequest.fromBuffer(reqBytes),
