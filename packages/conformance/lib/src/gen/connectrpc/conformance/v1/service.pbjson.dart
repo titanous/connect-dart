@@ -12,22 +12,21 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: connectrpc/conformance/v1/service.proto
-//
-// @dart = 2.12
+// Generated from connectrpc/conformance/v1/service.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
 import 'dart:typed_data' as $typed_data;
-
-import '../../../google/protobuf/any.pbjson.dart' as $0;
 
 @$core.Deprecated('Use unaryResponseDefinitionDescriptor instead')
 const UnaryResponseDefinition$json = {
@@ -759,97 +758,3 @@ final $typed_data.Uint8List rawHTTPResponseDescriptor = $convert.base64Decode(
     'VudHNIAFIFdW5hcnkSQwoGc3RyZWFtGAQgASgLMikuY29ubmVjdHJwYy5jb25mb3JtYW5jZS52'
     'MS5TdHJlYW1Db250ZW50c0gAUgZzdHJlYW0SPQoIdHJhaWxlcnMYBSADKAsyIS5jb25uZWN0cn'
     'BjLmNvbmZvcm1hbmNlLnYxLkhlYWRlclIIdHJhaWxlcnNCBgoEYm9keQ==');
-
-const $core.Map<$core.String, $core.dynamic> ConformanceServiceBase$json = {
-  '1': 'ConformanceService',
-  '2': [
-    {
-      '1': 'Unary',
-      '2': '.connectrpc.conformance.v1.UnaryRequest',
-      '3': '.connectrpc.conformance.v1.UnaryResponse'
-    },
-    {
-      '1': 'ServerStream',
-      '2': '.connectrpc.conformance.v1.ServerStreamRequest',
-      '3': '.connectrpc.conformance.v1.ServerStreamResponse',
-      '6': true
-    },
-    {
-      '1': 'ClientStream',
-      '2': '.connectrpc.conformance.v1.ClientStreamRequest',
-      '3': '.connectrpc.conformance.v1.ClientStreamResponse',
-      '5': true
-    },
-    {
-      '1': 'BidiStream',
-      '2': '.connectrpc.conformance.v1.BidiStreamRequest',
-      '3': '.connectrpc.conformance.v1.BidiStreamResponse',
-      '5': true,
-      '6': true
-    },
-    {
-      '1': 'Unimplemented',
-      '2': '.connectrpc.conformance.v1.UnimplementedRequest',
-      '3': '.connectrpc.conformance.v1.UnimplementedResponse'
-    },
-    {
-      '1': 'IdempotentUnary',
-      '2': '.connectrpc.conformance.v1.IdempotentUnaryRequest',
-      '3': '.connectrpc.conformance.v1.IdempotentUnaryResponse',
-      '4': {'34': 1},
-    },
-  ],
-};
-
-@$core.Deprecated('Use conformanceServiceDescriptor instead')
-const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
-    ConformanceServiceBase$messageJson = {
-  '.connectrpc.conformance.v1.UnaryRequest': UnaryRequest$json,
-  '.connectrpc.conformance.v1.UnaryResponseDefinition':
-      UnaryResponseDefinition$json,
-  '.connectrpc.conformance.v1.Header': Header$json,
-  '.connectrpc.conformance.v1.Error': Error$json,
-  '.google.protobuf.Any': $0.Any$json,
-  '.connectrpc.conformance.v1.RawHTTPResponse': RawHTTPResponse$json,
-  '.connectrpc.conformance.v1.MessageContents': MessageContents$json,
-  '.connectrpc.conformance.v1.StreamContents': StreamContents$json,
-  '.connectrpc.conformance.v1.StreamContents.StreamItem':
-      StreamContents_StreamItem$json,
-  '.connectrpc.conformance.v1.UnaryResponse': UnaryResponse$json,
-  '.connectrpc.conformance.v1.ConformancePayload': ConformancePayload$json,
-  '.connectrpc.conformance.v1.ConformancePayload.RequestInfo':
-      ConformancePayload_RequestInfo$json,
-  '.connectrpc.conformance.v1.ConformancePayload.ConnectGetInfo':
-      ConformancePayload_ConnectGetInfo$json,
-  '.connectrpc.conformance.v1.ServerStreamRequest': ServerStreamRequest$json,
-  '.connectrpc.conformance.v1.StreamResponseDefinition':
-      StreamResponseDefinition$json,
-  '.connectrpc.conformance.v1.ServerStreamResponse': ServerStreamResponse$json,
-  '.connectrpc.conformance.v1.ClientStreamRequest': ClientStreamRequest$json,
-  '.connectrpc.conformance.v1.ClientStreamResponse': ClientStreamResponse$json,
-  '.connectrpc.conformance.v1.BidiStreamRequest': BidiStreamRequest$json,
-  '.connectrpc.conformance.v1.BidiStreamResponse': BidiStreamResponse$json,
-  '.connectrpc.conformance.v1.UnimplementedRequest': UnimplementedRequest$json,
-  '.connectrpc.conformance.v1.UnimplementedResponse':
-      UnimplementedResponse$json,
-  '.connectrpc.conformance.v1.IdempotentUnaryRequest':
-      IdempotentUnaryRequest$json,
-  '.connectrpc.conformance.v1.IdempotentUnaryResponse':
-      IdempotentUnaryResponse$json,
-};
-
-/// Descriptor for `ConformanceService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
-final $typed_data.Uint8List conformanceServiceDescriptor = $convert.base64Decode(
-    'ChJDb25mb3JtYW5jZVNlcnZpY2USWgoFVW5hcnkSJy5jb25uZWN0cnBjLmNvbmZvcm1hbmNlLn'
-    'YxLlVuYXJ5UmVxdWVzdBooLmNvbm5lY3RycGMuY29uZm9ybWFuY2UudjEuVW5hcnlSZXNwb25z'
-    'ZRJxCgxTZXJ2ZXJTdHJlYW0SLi5jb25uZWN0cnBjLmNvbmZvcm1hbmNlLnYxLlNlcnZlclN0cm'
-    'VhbVJlcXVlc3QaLy5jb25uZWN0cnBjLmNvbmZvcm1hbmNlLnYxLlNlcnZlclN0cmVhbVJlc3Bv'
-    'bnNlMAEScQoMQ2xpZW50U3RyZWFtEi4uY29ubmVjdHJwYy5jb25mb3JtYW5jZS52MS5DbGllbn'
-    'RTdHJlYW1SZXF1ZXN0Gi8uY29ubmVjdHJwYy5jb25mb3JtYW5jZS52MS5DbGllbnRTdHJlYW1S'
-    'ZXNwb25zZSgBEm0KCkJpZGlTdHJlYW0SLC5jb25uZWN0cnBjLmNvbmZvcm1hbmNlLnYxLkJpZG'
-    'lTdHJlYW1SZXF1ZXN0Gi0uY29ubmVjdHJwYy5jb25mb3JtYW5jZS52MS5CaWRpU3RyZWFtUmVz'
-    'cG9uc2UoATABEnIKDVVuaW1wbGVtZW50ZWQSLy5jb25uZWN0cnBjLmNvbmZvcm1hbmNlLnYxLl'
-    'VuaW1wbGVtZW50ZWRSZXF1ZXN0GjAuY29ubmVjdHJwYy5jb25mb3JtYW5jZS52MS5VbmltcGxl'
-    'bWVudGVkUmVzcG9uc2USfQoPSWRlbXBvdGVudFVuYXJ5EjEuY29ubmVjdHJwYy5jb25mb3JtYW'
-    '5jZS52MS5JZGVtcG90ZW50VW5hcnlSZXF1ZXN0GjIuY29ubmVjdHJwYy5jb25mb3JtYW5jZS52'
-    'MS5JZGVtcG90ZW50VW5hcnlSZXNwb25zZSIDkAIB');
